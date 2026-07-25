@@ -78,7 +78,7 @@ filelock==3.16.1 ; python_full_version < '3.9'
     # via
     #   python-discovery
     #   virtualenv
-filelock==3.19.1 ; python_full_version == '3.9.*'
+filelock==3.20.3 ; python_full_version == '3.9.*'
     # via
     #   python-discovery
     #   virtualenv
@@ -92,7 +92,7 @@ humanize==4.13.0 ; python_full_version == '3.9.*'
     # via nox
 humanize==4.15.0 ; python_full_version >= '3.10'
     # via nox
-idna==3.11
+idna==3.15
     # via requests
 imagesize==1.5.0 ; python_full_version < '3.10'
     # via sphinx
@@ -189,7 +189,7 @@ pytest==8.3.5 ; python_full_version < '3.9'
     #   pytest-cov
     #   pytest-randomly
     #   pytest-xdist
-pytest==8.4.2 ; python_full_version == '3.9.*'
+pytest==9.0.3 ; python_full_version == '3.9.*'
     # via
     #   cryptography (pyproject.toml)
     #   pytest-benchmark
@@ -229,7 +229,7 @@ readme-renderer==44.0 ; python_full_version >= '3.9'
     # via cryptography (pyproject.toml)
 requests==2.32.4 ; python_full_version < '3.9'
     # via sphinx
-requests==2.32.5 ; python_full_version >= '3.9'
+requests==2.33.0 ; python_full_version >= '3.9'
     # via
     #   sphinx
     #   sphinxcontrib-spelling
@@ -330,9 +330,9 @@ typing-extensions==4.15.0 ; python_full_version >= '3.9'
     #   virtualenv
 urllib3==2.2.3 ; python_full_version < '3.9'
     # via requests
-urllib3==2.6.3 ; python_full_version >= '3.9'
+urllib3==2.7.0 ; python_full_version >= '3.9'
     # via requests
-uv==0.11.1
+uv==0.11.15
     # via nox
 virtualenv==21.2.0
     # via nox
